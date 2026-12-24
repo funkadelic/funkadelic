@@ -39,7 +39,7 @@ GROUPS = [
          "Syncs a full Claude Code setup across machines through a private Git repo you own.",
          "nomad.svg", "nomad.svg"),
         ("aiorainpoint", "aiorainpoint", ["Python", "PyPI"],
-         "Unofficial async Python client for the RainPoint Smart+ cloud API.",
+         "An async Python client for the RainPoint Smart+ cloud API.",
          "rainpoint.webp", "rainpoint-dark.webp"),
         ("claude-secret-scrub", "claude-secret-scrub", ["TypeScript", "Claude Code plugin"],
          "Redacts tokens, keys and passwords from tool output before Claude reads it.",

@@ -5,7 +5,7 @@ Hi, I'm Norm. These are the open-source projects I'm working on.
 <p>
 <a href="https://github.com/funkadelic/YART"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/YART-dark.svg"><img src="assets/YART-light.svg" width="410" alt="Yet Another React Table (YART): Search, sort and paginate large datasets in the browser with no table library."></picture></a>
 <a href="https://github.com/funkadelic/claude-nomad"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-nomad-dark.svg"><img src="assets/claude-nomad-light.svg" width="410" alt="claude-nomad: Syncs a full Claude Code setup across machines through a private Git repo you own."></picture></a>
-<a href="https://github.com/funkadelic/aiorainpoint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aiorainpoint-dark.svg"><img src="assets/aiorainpoint-light.svg" width="410" alt="aiorainpoint: Unofficial async Python client for the RainPoint Smart+ cloud API."></picture></a>
+<a href="https://github.com/funkadelic/aiorainpoint"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/aiorainpoint-dark.svg"><img src="assets/aiorainpoint-light.svg" width="410" alt="aiorainpoint: An async Python client for the RainPoint Smart+ cloud API."></picture></a>
 <a href="https://github.com/funkadelic/claude-secret-scrub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claude-secret-scrub-dark.svg"><img src="assets/claude-secret-scrub-light.svg" width="410" alt="claude-secret-scrub: Redacts tokens, keys and passwords from tool output before Claude reads it."></picture></a>
 </p>
 
