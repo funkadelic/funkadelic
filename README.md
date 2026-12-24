@@ -1,3 +1,5 @@
+Hi, I'm Norm. These are the open-source projects I'm working on.
+
 ## Developer tools & libraries
 
 <p>

@@ -27,6 +27,8 @@ THEMES = {
     },
 }
 
+INTRO = "Hi, I'm Norm. These are the open-source projects I'm working on."
+
 # (repo, title, tags, tagline, light artwork, dark artwork)
 GROUPS = [
     ("Developer tools & libraries", "", [
@@ -131,7 +133,7 @@ def picture(name, width, alt):
 
 
 def readme():
-    parts = []
+    parts = [INTRO]
     for heading, note, projects in GROUPS:
         cards = "\n".join(
             f'<a href="{GITHUB}/{repo}">{picture(repo, WIDTH, f"{title}: {tagline}")}</a>'
