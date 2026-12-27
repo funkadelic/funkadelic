@@ -34,7 +34,7 @@ GROUPS = [
     ("Developer tools & libraries", "", [
         ("YART", "Yet Another React Table (YART)", ["TypeScript", "React component", "npm"],
          "Search, sort and paginate large datasets in the browser with no table library.",
-         "yart.webp", "yart.webp"),
+         "yart.webp", "yart-dark.webp"),
         ("claude-nomad", "claude-nomad", ["TypeScript", "CLI", "npm", "Claude Code plugin"],
          "Syncs a full Claude Code setup across machines through a private Git repo you own.",
          "nomad.svg", "nomad.svg"),
@@ -64,7 +64,7 @@ GROUPS = [
          "delta.svg", "delta.svg"),
     ]),
 ]
-FULL_BLEED = {"yart.webp": 151, "nomad.svg": 236}  # height at card width; the panel crops the bottom
+FULL_BLEED = {"yart.webp": 151, "yart-dark.webp": 151, "nomad.svg": 236}  # height at card width; the panel crops the bottom
 
 
 def data_uri(name):
